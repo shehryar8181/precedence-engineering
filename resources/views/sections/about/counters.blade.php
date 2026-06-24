@@ -23,7 +23,7 @@
             @endforeach
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-x-8 lg:gap-x-16 gap-y-6 mb-16 lg:pt-35">
+        <div class="grid grid-cols-1 lg:grid-cols-[auto_1fr] gap-x-8 lg:gap-x-16 gap-y-6 mb-16 lg:pt-40">
 
             <div class="flex items-start gap-2 flex-shrink-0 lg:row-start-1">
                 <span class="w-2 h-2 rounded-full bg-white inline-block mt-1.5"></span>

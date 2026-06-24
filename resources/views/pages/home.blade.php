@@ -11,5 +11,6 @@
     @include('sections.home.processsection')
     @include('sections.home.aboutsection')
     @include('sections.home.testimonial')
+    <x-newsletter />
 
 @endsection

@@ -1,7 +1,7 @@
-<section class="w-full py-16 sm:py-20 lg:py-24" style="background-color: #111111;">
+<section class="w-full py-16 sm:py-20 lg:py-24">
     <div class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[50px]">
 
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-10 sm:mb-12">
+        <div class="flex flex-col sm:flex-row sm:items-center gap-3 lg:gap-70 mb-10 sm:mb-12">
             <div class="flex items-center gap-2 flex-shrink-0">
                 <span class="w-2 h-2 rounded-full bg-white inline-block"></span>
                 <span class="text-white text-sm">Testimonials</span>

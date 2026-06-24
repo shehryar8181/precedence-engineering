@@ -10,15 +10,17 @@
         <ul class="nav-menu flex items-center gap-8 xl:gap-[120px] w-full">
             <li><a href="{{ url('/') }}">Home</a></li>
             <li><a href="{{ url('/about') }}">About</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Process</a></li>
+            <li><a href="{{ url('/projects') }}">Projects</a></li>
+            <li><a href="{{ url('/services') }}">Services</a></li>
+            <li><a href="{{ url('/process') }}">Process</a></li>
         </ul>
     </nav>
 
     <div class="flex items-center gap-4">
         <div class="header-btn hidden lg:block">
-            <x-button>Contact Us</x-button>
+            <a href="{{ url('/contact') }}">
+                <x-button>Contact Us</x-button>
+            </a>
         </div>
         <button id="menu-toggle" class="lg:hidden relative w-8 h-8 flex flex-col justify-center items-center gap-[6px]" aria-label="Toggle Menu">
             <span id="bar1" class="block w-6 h-[2px] bg-white rounded transition-all duration-300 origin-center"></span>
@@ -35,12 +37,14 @@
             <ul class="flex flex-col">
                 <li><a href="{{ url('/') }}" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">Home <span class="text-white/30 text-xs">→</span></a></li>
                 <li><a href="{{ url('/about') }}" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">About <span class="text-white/30 text-xs">→</span></a></li>
-                <li><a href="#" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">Projects <span class="text-white/30 text-xs">→</span></a></li>
-                <li><a href="#" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">Services <span class="text-white/30 text-xs">→</span></a></li>
-                <li><a href="#" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px]">Process <span class="text-white/30 text-xs">→</span></a></li>
+                <li><a href="{{ url('/projects') }}" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">Projects <span class="text-white/30 text-xs">→</span></a></li>
+                <li><a href="{{ url('/services') }}" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px] border-b border-white/10">Services <span class="text-white/30 text-xs">→</span></a></li>
+                <li><a href="{{ url('/process') }}" class="flex items-center justify-between py-4 text-(--primary-text) text-[15px]">Process <span class="text-white/30 text-xs">→</span></a></li>
             </ul>
         </nav>
-        <x-button>Contact Us</x-button>
+        <a href="{{ url('/contact') }}">
+            <x-button>Contact Us</x-button>
+        </a>
     </div>
 
 </header>
